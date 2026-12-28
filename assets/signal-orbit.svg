@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">Signal orbit</title>
+  <desc id="desc">An abstract animated orbital system linking intelligent software, reliable systems, and human-centred design.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset=".52" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .orbit{fill:none;stroke:url(#line);stroke-width:1.4;opacity:.48;transform-box:fill-box;transform-origin:center;animation:spin 24s linear infinite}
+      .orbit.slow{animation-duration:38s;animation-direction:reverse}
+      .orbit.fast{animation-duration:16s}
+      .pulse{animation:pulse 3.8s ease-in-out infinite}
+      .label{font:600 12px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:2.5px;fill:#94a3b8}
+      .node{fill:#0f172a;stroke:#67e8f9;stroke-width:1.5}
+      .core{fill:#a78bfa;filter:drop-shadow(0 0 8px #8b5cf6)}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+      @media(prefers-reduced-motion:reduce){.orbit,.pulse{animation:none}}
+      @media(prefers-color-scheme:light){.label{fill:#475569}.node{fill:#f8fafc}}
+    </style>
+  </defs>
+  <ellipse cx="600" cy="110" rx="590" ry="105" fill="url(#glow)" opacity=".35"/>
+  <g transform="translate(600 110)">
+    <ellipse class="orbit" rx="410" ry="62"/>
+    <ellipse class="orbit slow" rx="330" ry="91" transform="rotate(24)"/>
+    <ellipse class="orbit fast" rx="245" ry="104" transform="rotate(-19)"/>
+    <ellipse class="orbit slow" rx="150" ry="112" transform="rotate(48)"/>
+    <circle r="47" fill="url(#glow)"/>
+    <circle class="core pulse" r="8"/>
+    <circle class="node" cx="-410" cy="0" r="5"/>
+    <circle class="node" cx="330" cy="-91" r="5"/>
+    <circle class="node" cx="245" cy="104" r="5"/>
+    <circle class="node" cx="-150" cy="-112" r="5"/>
+    <circle cx="0" cy="-62" r="3" fill="#38bdf8"/>
+    <circle cx="0" cy="62" r="3" fill="#a78bfa"/>
+  </g>
+  <g class="label">
+    <text x="46" y="34">01 / INTELLIGENCE</text>
+    <text x="846" y="34">02 / SYSTEMS</text>
+    <text x="46" y="202">03 / EXPERIMENTS</text>
+    <text x="846" y="202">04 / HUMAN-CENTRED</text>
+  </g>
+  <path d="M46 48H250M950 48H1154M46 184H250M950 184H1154" stroke="url(#line)" opacity=".35"/>
+</svg>
