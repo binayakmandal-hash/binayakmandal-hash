@@ -7,6 +7,11 @@ I like building software that shows its reasoning. A scam filter that tells you 
 
 Most of my projects start as a sketch in my notebook.
 
+<p align="center">
+  <img src="assets/signal-orbit.svg" width="100%" alt="Animated orbital map connecting intelligence, systems, experiments and human-centred design.">
+</p>
+
+
 ### Things I've built
 
 <a href="https://github.com/binayakmandal-hash/PRISM-TC">
